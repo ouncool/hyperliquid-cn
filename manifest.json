@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "Hyperliquid 中文标注",
+  "version": "1.0.0",
+  "description": "在 Hyperliquid 交易界面上为美股、大宗商品、指数等产品显示中文名称",
+  "content_scripts": [
+    {
+      "matches": ["*://app.hyperliquid.xyz/*"],
+      "js": ["names.js", "content.js"],
+      "css": ["styles.css"],
+      "run_at": "document_idle"
+    }
+  ],
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}

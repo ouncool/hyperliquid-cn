@@ -1,0 +1,24 @@
+/* Hyperliquid 中文标注样式 */
+
+/* 市场列表中的中文标注（表格行内） */
+tr .hl-cn-name {
+  color: rgba(200, 200, 200, 0.6);
+  font-size: 11px;
+  margin-left: 4px;
+  white-space: nowrap;
+}
+
+/* 顶部交易对区域的中文标注 */
+div[class*="sc-bjfHbI"] + .hl-cn-name {
+  color: rgba(200, 200, 200, 0.6);
+  font-size: 14px;
+  margin-left: 6px;
+  align-self: center;
+}
+
+/* 下单区的中文标注 */
+div[class*="sc-gikAfH"] + .hl-cn-name {
+  color: rgba(200, 200, 200, 0.6);
+  font-size: 12px;
+  margin-left: 4px;
+}
