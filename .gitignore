@@ -1,0 +1,9 @@
+# Node / editor
+.DS_Store
+.vscode/
+
+# Chrome extension build artifacts
+*.crx
+
+# Git metadata
+# ignore files generated during development
